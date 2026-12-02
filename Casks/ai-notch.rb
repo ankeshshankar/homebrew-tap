@@ -1,6 +1,6 @@
 cask "ai-notch" do
-  version "0.15.0"
-  sha256 "b9cec1e1e8e2d837d17f89f88a14ad472a1e658e67ed43b04e465e191560fc17"
+  version "0.16.0"
+  sha256 "004671c4fb06274a2f4c4633d872fdf26a3cd961de455dbf15b1588477584993"
 
   url "https://github.com/ankeshshankar/ai-notch/releases/download/v#{version}/AI-Notch-#{version}.dmg"
   name "AI Notch"
@@ -12,7 +12,7 @@ cask "ai-notch" do
     strategy :github_latest
   end
 
-  depends_on macos: :sequoia
+  depends_on macos: :tahoe
 
   app "AINotch.app"
 

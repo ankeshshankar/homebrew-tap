@@ -1,6 +1,6 @@
 cask "ai-notch" do
-  version "1.0.0"
-  sha256 "3c0c6c01d1349b5df94eb097b7820de23bdb10ea88eaba8e81dbe5e4ceef8835"
+  version "1.0.1"
+  sha256 "0ce0798cea0b1a22874c4586cf0de024dc5a1dcabfbf7a25ec755ee1f0e1f1c6"
 
   url "https://github.com/ankeshshankar/ai-notch/releases/download/v#{version}/AI-Notch-#{version}.dmg"
   name "AI Notch"
